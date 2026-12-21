@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "甜日子 Sweet Days",
+  "short_name": "甜日子",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf5ed",
+  "theme_color": "#faf5ed",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
